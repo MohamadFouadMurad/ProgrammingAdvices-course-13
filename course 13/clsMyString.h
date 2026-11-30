@@ -24,9 +24,9 @@ public:
 		_clsUndo.push(_Value);
 		_Value = Value;
 
-		while (!_clsRedo.IsEmpty())
+		if (!_clsRedo.IsEmpty())
 		{
-			_clsRedo.pop();
+			_clsRedo.clear();
 		}
 	}
 

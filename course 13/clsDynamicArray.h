@@ -300,4 +300,3 @@ public:
 		return 	InsertAt(_Size, Value);
 	}
 };
-

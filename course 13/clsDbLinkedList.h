@@ -330,7 +330,7 @@ public:
 	{
 		Node* current = GetNode(Index);
 
-		if (current==nullptr)
+		if (current == nullptr)
 		{
 			return false;
 		}
